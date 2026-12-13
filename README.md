@@ -4,9 +4,9 @@
 
 I like to build and solve complex problems. You can find different projects, experiements and prototypes within my repos.
 
-Current @Wealthsimple
+Current @Shopify
   
-Prev @ PointClickCare, RBC 
+Prev @ Wealthsimple, PointClickCare, RBC 
 
 ## School Clubs
 * Controls Engineering Co-Lead || McMaster Rocketry || July 2024 - April 2025
